@@ -62,7 +62,7 @@ jobs:
           echo "Updating release $release_tag with non-Windows assets for app version $app_version"
 
       - name: Checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
 
       - name: Setup Node.js
         uses: actions/setup-node@v6
